@@ -37,7 +37,7 @@ const FICHES = [
     auteur: "MehdiTR"
   },
   {
-  titre: "Vigiliance par rapport aux affaires personnelles",
+  titre: "Attention aux affaires personnelles",
   categorie: "Vie pratique",
   texte: "Soyez vigilant par rapport à vos affaires personnelles, ne laissez pas vos affaires sans surveillance s'il vous plaît",
   auteur: "MehdiTR"
