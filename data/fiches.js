@@ -36,6 +36,12 @@ const FICHES = [
     texte: "Respectez la propreté de la salle de travail, ne laissez pas vos déchets derrière vous s'il vous plaît",
     auteur: "MehdiTR"
   },
+  {
+  titre: "Attention aux affaires personnelles",
+  categorie: "Vie pratique",
+  texte: "Soyez vigilant par rapport à vos affaires personnelles, ne laissez pas vos affaires sans surveillance s'il vous plaît",
+  auteur: "MehdiTR"
+},
 
   {
     titre: "Le distributeur du deuxième",
