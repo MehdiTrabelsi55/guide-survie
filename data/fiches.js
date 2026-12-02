@@ -80,6 +80,14 @@ const FICHES = [
 
   // ===== AJOUTEZ VOS FICHES CI-DESSOUS =====
 
+ {
+    titre: "Bien travailler en groupe",
+    categorie: "Etudes",
+    texte: "Répartissez les tâches dès le début selon les compétences de chacun, communiquez régulièrement. Pensez à partager votre avancement pour éviter que tout le travail repose sur une seule personne.",
+    auteur: "Zakaria"
+  },
+
+
     {
     titre: "Une incomprehension",
     categorie: "Etudiant",
