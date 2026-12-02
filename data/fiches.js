@@ -31,6 +31,14 @@ const FICHES = [
     auteur: "L'équipe pédagogique"
   },
   {
+    titre: "Comment éliminer le stress",
+    categorie: "bien-être psychologique",
+    texte: "Participer à des clubs c'est le moyen le plus efficace d'éliminer le stress tout en enrichissant notre dossier scolaire.",
+    auteur: "Skander"
+  },
+
+  
+  {
     titre: "Respectez la propreté de la salle de travail",
     categorie: "hygiène",
     texte: "Respectez la propreté de la salle de travail, ne laissez pas vos déchets derrière vous s'il vous plaît",
