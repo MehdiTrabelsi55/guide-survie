@@ -42,6 +42,13 @@ const FICHES = [
   texte: "Soyez vigilant par rapport à vos affaires personnelles, ne laissez pas vos affaires sans surveillance s'il vous plaît",
   auteur: "MehdiTR"
 },
+ 
+  {
+    titre: "La bonne organisation et la gestion du temps sont très importantes",
+    categorie: "Études",
+    texte: "Il faut bien s'organiser et savoir gérer son temps pour ne pas accumuler les retards.",
+    auteur: "Kenza"
+  },
 
   {
     titre: "Le distributeur du deuxième",
