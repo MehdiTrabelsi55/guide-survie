@@ -37,6 +37,12 @@ const FICHES = [
     auteur: "MehdiTR"
   },
   {
+    titre: "L'importance de dormir",
+    categorie: "devellopement personnel",
+    texte: "il faut toujour dormir au moins 8heures par nuits, autrement tout ce qu'on fait sera contre productif ",
+    auteur: "Youssef Abidi"
+  },
+  {
   titre: "Attention aux affaires personnelles",
   categorie: "Vie pratique",
   texte: "Soyez vigilant par rapport à vos affaires personnelles, ne laissez pas vos affaires sans surveillance s'il vous plaît",
