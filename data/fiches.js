@@ -118,9 +118,9 @@ const FICHES = [
   { 
     ajout:"fiche-BenJemai"
     
-  }
-=======
-{
+  },
+
+  {
     titre: "netoyer la salle de travail",
     categorie: "Vie pratique",
     texte: "nettoyer la salle de travail après utilisation pour le confort de tous.",
